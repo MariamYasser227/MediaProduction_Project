@@ -33,5 +33,8 @@ namespace MediaProduction.Forms
             InquiriesForm inquiryForm = new InquiriesForm();
             inquiryForm.Show();
         }
+
+
+        
     }
 }

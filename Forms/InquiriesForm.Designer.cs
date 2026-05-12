@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(InquiriesForm));
             btnInquiry1 = new Button();
             btnInquiry2 = new Button();
             btnInquiry3 = new Button();
@@ -109,6 +110,8 @@
             // 
             // panel1
             // 
+            panel1.BackgroundImage = (Image)resources.GetObject("panel1.BackgroundImage");
+            panel1.BackgroundImageLayout = ImageLayout.Stretch;
             panel1.Controls.Add(btnInquiry1);
             panel1.Controls.Add(btnInquiry6);
             panel1.Controls.Add(btnInquiry2);
@@ -123,11 +126,15 @@
             // 
             // dgvInquiries
             // 
+            dgvInquiries.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            dgvInquiries.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvInquiries.BackgroundColor = SystemColors.ActiveBorder;
             dgvInquiries.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvInquiries.Location = new Point(-21, 225);
+            dgvInquiries.Location = new Point(0, 220);
+            dgvInquiries.Margin = new Padding(20);
             dgvInquiries.Name = "dgvInquiries";
             dgvInquiries.RowHeadersWidth = 51;
-            dgvInquiries.Size = new Size(1847, 615);
+            dgvInquiries.Size = new Size(1826, 562);
             dgvInquiries.TabIndex = 7;
             // 
             // InquiriesForm
